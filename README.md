@@ -19,12 +19,12 @@ Your task is to take the provided codebase and **improve it to production qualit
 
 ## 📦 How to Deliver
 
-1. Clone this repo.
-2. Create a **new repository under your own GitHub account**.
-3. Create a **PR with your solution** in your own repo.
+1. Click **"Use this template"** to create your own copy of this repository.
+2. Work on your solution in your repo.
+3. Create a **PR with your changes** in your own repo.
 4. Share the link to the PR with us.
 
-> **Do not** send a pull request directly to this repository.
+> **Do not** send a pull request to this repository.
 
 ---
 
