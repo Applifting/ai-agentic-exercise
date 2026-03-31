@@ -12,7 +12,19 @@ Your task is to take the provided codebase and **improve it to production qualit
    For example: search, favorites, etc.
 3. We’re more interested in **quality over quantity**.  
 4. You can use **any library or tool you would normally use in a real project** (for styling, data fetching, state management, etc.).
-5. **Document and explain** what you've updated and why you think it was for the better.
+5. **Document and explain** what you’ve updated and why you think it was for the better.
+6. **Think about scale** — approach this as if the project were 100x larger.
+
+---
+
+## 📦 How to Deliver
+
+1. Clone this repo.
+2. Create a **new repository under your own GitHub account**.
+3. Create a **PR with your solution** in your own repo.
+4. Share the link to the PR with us.
+
+> **Do not** send a pull request directly to this repository.
 
 ---
 
