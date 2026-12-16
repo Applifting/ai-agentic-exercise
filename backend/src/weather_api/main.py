@@ -128,3 +128,12 @@ async def delete_city(id, token: str = ""):
     db.execute("DELETE FROM cities WHERE id = " + id)
     db.commit()
     return {"status": "ok"}
+
+
+from weather_api.assistant import ask_assistant  # noqa: E402
+
+
+@app.post("/chat")
+async def chat(request: Request):
+    body = await request.json()
+    return {"reply": ask_assistant(body["message"])}
